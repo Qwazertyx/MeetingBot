@@ -1,0 +1,13 @@
++123456789
++123456789
+
+Hi everyone,
+
+Here are the topics we covered in our last meeting:
+- Q3 planning
+- Roadmap updates
+- Hiring timelines
+
+
+Best,
+Team Lead
